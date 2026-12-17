@@ -1,0 +1,7 @@
+apply from: 'gradle/scripts/helpers.gradle'
+repositories {
+    mavenLocal() // Must be last for caching to work
+}
+dependencies {
+    runtimeOnly 'com.cleanroommc:strip-latest-forge-requirements:1.0'
+}

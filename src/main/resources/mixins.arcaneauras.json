@@ -1,0 +1,11 @@
+{
+  "package": "com.crunkazcanbe.arcaneauras.mixin",
+  "required": true,
+  "refmap": "mixins.arcaneauras.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "client": ["MixinRenderItem", "MixinLayerArmorBase"],
+  "injectors": {"defaultRequire": 1}
+}
